@@ -27,3 +27,9 @@ The six added themes still need physical Android appearance, seam/pole, update-i
 Source artwork may show repetition/joins, baked shading or spherical pole artifacts; mip limits can shimmer at distance. Corrupted Memory's checker/glitch artwork is deliberate and static. Map generation is synchronous; pathological custom generation settings can recursively retry without a fixed retry budget. Chunk culling, approximate captured-body carrying and a stuck-consumption timeout remain intentional implementation tradeoffs.
 
 Run portable checks using the commands in [README](../README.md). Two GPU-dependent assertions are explicitly skipped by headless Dummy and require a real Compatibility display. Physical Android checks and hosted CI runs must be distinguished from local headless/rendered results.
+
+## Hosted runner compatibility follow-up
+
+The first hosted run of the release commit failed before project validation: `android-actions/setup-android@v3` defaults to installing the retired Android SDK `tools` package. A publication-only follow-up on `main` explicitly requests `platform-tools`; the existing SDK35 installation step is retained. Runtime source/version and the published APK are unchanged.
+
+The `v0.5.1` tag and uploaded source archive intentionally remain tied to the original release commit. If reusing that archive's workflow, apply the same `packages: platform-tools` input or take the workflow from `main`. Manual Godot export instructions are unaffected. The current Actions badge links to the latest hosted result; no earlier failed run is reported as a pass.
