@@ -1,0 +1,704 @@
+{
+  "theme": "liminal_space",
+  "texture": "liminal_space_atlas.png",
+  "width": 2048,
+  "height": 1024,
+  "columns": 8,
+  "rows": 4,
+  "cell_size": 256,
+  "padding": 8,
+  "origin": "top-left",
+  "content_size": 240,
+  "tiles": {
+    "aged_carpet": {
+      "index": 0,
+      "column": 0,
+      "row": 0,
+      "content_rect_px": [
+        8,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.24169921875
+      ]
+    },
+    "beige_floor_tiles": {
+      "index": 1,
+      "column": 1,
+      "row": 0,
+      "content_rect_px": [
+        264,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.24169921875
+      ]
+    },
+    "damask_wallpaper": {
+      "index": 2,
+      "column": 2,
+      "row": 0,
+      "content_rect_px": [
+        520,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.24169921875
+      ]
+    },
+    "striped_wallpaper": {
+      "index": 3,
+      "column": 3,
+      "row": 0,
+      "content_rect_px": [
+        776,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.24169921875
+      ]
+    },
+    "peeling_plaster": {
+      "index": 4,
+      "column": 4,
+      "row": 0,
+      "content_rect_px": [
+        1032,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.24169921875
+      ]
+    },
+    "fluorescent_panel": {
+      "index": 5,
+      "column": 5,
+      "row": 0,
+      "content_rect_px": [
+        1288,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.24169921875
+      ]
+    },
+    "ventilation": {
+      "index": 6,
+      "column": 6,
+      "row": 0,
+      "content_rect_px": [
+        1544,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.24169921875
+      ]
+    },
+    "ceiling_tile": {
+      "index": 7,
+      "column": 7,
+      "row": 0,
+      "content_rect_px": [
+        1800,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.24169921875
+      ]
+    },
+    "filing_cabinet": {
+      "index": 8,
+      "column": 0,
+      "row": 1,
+      "content_rect_px": [
+        8,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.49169921875
+      ]
+    },
+    "green_lockers": {
+      "index": 9,
+      "column": 1,
+      "row": 1,
+      "content_rect_px": [
+        264,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.49169921875
+      ]
+    },
+    "cream_cabinet": {
+      "index": 10,
+      "column": 2,
+      "row": 1,
+      "content_rect_px": [
+        520,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.49169921875
+      ]
+    },
+    "wood_door": {
+      "index": 11,
+      "column": 3,
+      "row": 1,
+      "content_rect_px": [
+        776,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.49169921875
+      ]
+    },
+    "exit_door": {
+      "index": 12,
+      "column": 4,
+      "row": 1,
+      "content_rect_px": [
+        1032,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.49169921875
+      ]
+    },
+    "mustard_upholstery": {
+      "index": 13,
+      "column": 5,
+      "row": 1,
+      "content_rect_px": [
+        1288,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.49169921875
+      ]
+    },
+    "cardboard_box": {
+      "index": 14,
+      "column": 6,
+      "row": 1,
+      "content_rect_px": [
+        1544,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.49169921875
+      ]
+    },
+    "crt_monitor": {
+      "index": 15,
+      "column": 7,
+      "row": 1,
+      "content_rect_px": [
+        1800,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.49169921875
+      ]
+    },
+    "striped_ball": {
+      "index": 16,
+      "column": 0,
+      "row": 2,
+      "content_rect_px": [
+        8,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.74169921875
+      ]
+    },
+    "yellow_ball": {
+      "index": 17,
+      "column": 1,
+      "row": 2,
+      "content_rect_px": [
+        264,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.74169921875
+      ]
+    },
+    "green_ball": {
+      "index": 18,
+      "column": 2,
+      "row": 2,
+      "content_rect_px": [
+        520,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.74169921875
+      ]
+    },
+    "woven_ball": {
+      "index": 19,
+      "column": 3,
+      "row": 2,
+      "content_rect_px": [
+        776,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.74169921875
+      ]
+    },
+    "cream_ball": {
+      "index": 20,
+      "column": 4,
+      "row": 2,
+      "content_rect_px": [
+        1032,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.74169921875
+      ]
+    },
+    "rubber_floor": {
+      "index": 21,
+      "column": 5,
+      "row": 2,
+      "content_rect_px": [
+        1288,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.74169921875
+      ]
+    },
+    "diamond_plate": {
+      "index": 22,
+      "column": 6,
+      "row": 2,
+      "content_rect_px": [
+        1544,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.74169921875
+      ]
+    },
+    "dark_wood": {
+      "index": 23,
+      "column": 7,
+      "row": 2,
+      "content_rect_px": [
+        1800,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.74169921875
+      ]
+    },
+    "red_stripe_wrap": {
+      "index": 24,
+      "column": 0,
+      "row": 3,
+      "content_rect_px": [
+        8,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.99169921875
+      ]
+    },
+    "yellow_column_wrap": {
+      "index": 25,
+      "column": 1,
+      "row": 3,
+      "content_rect_px": [
+        264,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.99169921875
+      ]
+    },
+    "green_column_wrap": {
+      "index": 26,
+      "column": 2,
+      "row": 3,
+      "content_rect_px": [
+        520,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.99169921875
+      ]
+    },
+    "damask_wrap": {
+      "index": 27,
+      "column": 3,
+      "row": 3,
+      "content_rect_px": [
+        776,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.99169921875
+      ]
+    },
+    "plaster_wrap": {
+      "index": 28,
+      "column": 4,
+      "row": 3,
+      "content_rect_px": [
+        1032,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.99169921875
+      ]
+    },
+    "yellow_tiles": {
+      "index": 29,
+      "column": 5,
+      "row": 3,
+      "content_rect_px": [
+        1288,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.99169921875
+      ]
+    },
+    "green_tiles": {
+      "index": 30,
+      "column": 6,
+      "row": 3,
+      "content_rect_px": [
+        1544,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.99169921875
+      ]
+    },
+    "wood_slats": {
+      "index": 31,
+      "column": 7,
+      "row": 3,
+      "content_rect_px": [
+        1800,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.99169921875
+      ]
+    }
+  },
+  "display_name": "Liminal Space",
+  "floor": {
+    "texture": "liminal_space_floor.png",
+    "width": 512,
+    "height": 512,
+    "repeat_axes": [
+      "u",
+      "v"
+    ]
+  },
+  "shape_pools": {
+    "cube": [
+      "filing_cabinet",
+      "green_lockers",
+      "cream_cabinet",
+      "mustard_upholstery",
+      "cardboard_box",
+      "crt_monitor"
+    ],
+    "box": [
+      "filing_cabinet",
+      "green_lockers",
+      "cream_cabinet",
+      "wood_door",
+      "exit_door",
+      "mustard_upholstery",
+      "cardboard_box",
+      "crt_monitor",
+      "ventilation"
+    ],
+    "sphere": [
+      "striped_ball",
+      "yellow_ball",
+      "green_ball",
+      "woven_ball",
+      "cream_ball"
+    ],
+    "pillar": [
+      "damask_wallpaper",
+      "striped_wallpaper",
+      "peeling_plaster",
+      "green_lockers",
+      "wood_door",
+      "exit_door",
+      "red_stripe_wrap",
+      "yellow_column_wrap",
+      "green_column_wrap",
+      "yellow_tiles",
+      "green_tiles",
+      "wood_slats"
+    ],
+    "cylinder": [
+      {
+        "side": "red_stripe_wrap",
+        "cap": "diamond_plate"
+      },
+      {
+        "side": "yellow_column_wrap",
+        "cap": "rubber_floor"
+      },
+      {
+        "side": "green_column_wrap",
+        "cap": "diamond_plate"
+      },
+      {
+        "side": "damask_wrap",
+        "cap": "ceiling_tile"
+      },
+      {
+        "side": "plaster_wrap",
+        "cap": "dark_wood"
+      }
+    ]
+  },
+  "notes": [
+    "Same metadata schema as suburban_town_atlas.json. All tile UV bounds are texel centers; origin top-left.",
+    "RGB albedo only. Original preview swatches cropped and repacked; no additional maps or geometry required.",
+    "Sphere preview images were approximately unprojected to periodic spherical UV maps using a mirrored hidden hemisphere; not a recovered original unlit material. Flat sphere variants also have periodic U edges.",
+    "Cylinder side UV maps use a flattened/periodic approximation of the front preview; top and bottom use separate planar cap textures. Candy diagonal wraps reconstructed from sampled preview colors.",
+    "Floor texture edge-blended for repeat in both directions. Extruded 8px gutters reduce atlas bleeding but cannot isolate all mip levels.",
+    "Validate appearance, UV orientation, tiling, mip bleeding and resource handling in the existing Godot renderer. No in-engine tests performed."
+  ]
+}

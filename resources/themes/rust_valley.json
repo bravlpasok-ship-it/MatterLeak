@@ -1,0 +1,8 @@
+{
+  "id": "rust_valley",
+  "display_name": "Rust Valley",
+  "floor_texture": "res://resources/textures/rust_valley/rust_valley_floor.png",
+  "atlas": "res://resources/textures/rust_valley/rust_valley_atlas.png",
+  "metadata": "res://resources/textures/rust_valley/rust_valley_atlas.json",
+  "mirror_sphere_longitude": false
+}

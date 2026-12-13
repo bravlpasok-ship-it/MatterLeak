@@ -1,0 +1,704 @@
+{
+  "theme": "rust_valley",
+  "texture": "rust_valley_atlas.png",
+  "width": 2048,
+  "height": 1024,
+  "columns": 8,
+  "rows": 4,
+  "cell_size": 256,
+  "padding": 8,
+  "origin": "top-left",
+  "content_size": 240,
+  "tiles": {
+    "cracked_asphalt": {
+      "index": 0,
+      "column": 0,
+      "row": 0,
+      "content_rect_px": [
+        8,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.24169921875
+      ]
+    },
+    "rust_diamond_plate": {
+      "index": 1,
+      "column": 1,
+      "row": 0,
+      "content_rect_px": [
+        264,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.24169921875
+      ]
+    },
+    "peeling_blue_paint": {
+      "index": 2,
+      "column": 2,
+      "row": 0,
+      "content_rect_px": [
+        520,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.24169921875
+      ]
+    },
+    "rust_riveted_plates": {
+      "index": 3,
+      "column": 3,
+      "row": 0,
+      "content_rect_px": [
+        776,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.24169921875
+      ]
+    },
+    "hazard_diagonal": {
+      "index": 4,
+      "column": 4,
+      "row": 0,
+      "content_rect_px": [
+        1032,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.24169921875
+      ]
+    },
+    "rust_crate": {
+      "index": 5,
+      "column": 5,
+      "row": 0,
+      "content_rect_px": [
+        1288,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.24169921875
+      ]
+    },
+    "olive_toolbox": {
+      "index": 6,
+      "column": 6,
+      "row": 0,
+      "content_rect_px": [
+        1544,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.24169921875
+      ]
+    },
+    "red_toolbox": {
+      "index": 7,
+      "column": 7,
+      "row": 0,
+      "content_rect_px": [
+        1800,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.24169921875
+      ]
+    },
+    "yellow_vent": {
+      "index": 8,
+      "column": 0,
+      "row": 1,
+      "content_rect_px": [
+        8,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.49169921875
+      ]
+    },
+    "analog_control": {
+      "index": 9,
+      "column": 1,
+      "row": 1,
+      "content_rect_px": [
+        264,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.49169921875
+      ]
+    },
+    "locker": {
+      "index": 10,
+      "column": 2,
+      "row": 1,
+      "content_rect_px": [
+        520,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.49169921875
+      ]
+    },
+    "fan_panel": {
+      "index": 11,
+      "column": 3,
+      "row": 1,
+      "content_rect_px": [
+        776,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.49169921875
+      ]
+    },
+    "rusty_vent": {
+      "index": 12,
+      "column": 4,
+      "row": 1,
+      "content_rect_px": [
+        1032,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.49169921875
+      ]
+    },
+    "fuel_can": {
+      "index": 13,
+      "column": 5,
+      "row": 1,
+      "content_rect_px": [
+        1288,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.49169921875
+      ]
+    },
+    "wood_pallet": {
+      "index": 14,
+      "column": 6,
+      "row": 1,
+      "content_rect_px": [
+        1544,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.49169921875
+      ]
+    },
+    "peeling_red_stripe": {
+      "index": 15,
+      "column": 7,
+      "row": 1,
+      "content_rect_px": [
+        1800,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.49169921875
+      ]
+    },
+    "red_rust_sphere": {
+      "index": 16,
+      "column": 0,
+      "row": 2,
+      "content_rect_px": [
+        8,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.74169921875
+      ]
+    },
+    "blue_rust_sphere": {
+      "index": 17,
+      "column": 1,
+      "row": 2,
+      "content_rect_px": [
+        264,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.74169921875
+      ]
+    },
+    "yellow_rust_sphere": {
+      "index": 18,
+      "column": 2,
+      "row": 2,
+      "content_rect_px": [
+        520,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.74169921875
+      ]
+    },
+    "bare_rust_sphere": {
+      "index": 19,
+      "column": 3,
+      "row": 2,
+      "content_rect_px": [
+        776,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.74169921875
+      ]
+    },
+    "turquoise_peeling": {
+      "index": 20,
+      "column": 4,
+      "row": 2,
+      "content_rect_px": [
+        1032,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.74169921875
+      ]
+    },
+    "white_peeling": {
+      "index": 21,
+      "column": 5,
+      "row": 2,
+      "content_rect_px": [
+        1288,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.74169921875
+      ]
+    },
+    "red_peeling": {
+      "index": 22,
+      "column": 6,
+      "row": 2,
+      "content_rect_px": [
+        1544,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.74169921875
+      ]
+    },
+    "dark_plates": {
+      "index": 23,
+      "column": 7,
+      "row": 2,
+      "content_rect_px": [
+        1800,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.74169921875
+      ]
+    },
+    "red_drum_wrap": {
+      "index": 24,
+      "column": 0,
+      "row": 3,
+      "content_rect_px": [
+        8,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.99169921875
+      ]
+    },
+    "yellow_drum_wrap": {
+      "index": 25,
+      "column": 1,
+      "row": 3,
+      "content_rect_px": [
+        264,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.99169921875
+      ]
+    },
+    "blue_drum_wrap": {
+      "index": 26,
+      "column": 2,
+      "row": 3,
+      "content_rect_px": [
+        520,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.99169921875
+      ]
+    },
+    "white_drum_wrap": {
+      "index": 27,
+      "column": 3,
+      "row": 3,
+      "content_rect_px": [
+        776,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.99169921875
+      ]
+    },
+    "diamond_cap": {
+      "index": 28,
+      "column": 4,
+      "row": 3,
+      "content_rect_px": [
+        1032,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.99169921875
+      ]
+    },
+    "turquoise_cap": {
+      "index": 29,
+      "column": 5,
+      "row": 3,
+      "content_rect_px": [
+        1288,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.99169921875
+      ]
+    },
+    "red_cap": {
+      "index": 30,
+      "column": 6,
+      "row": 3,
+      "content_rect_px": [
+        1544,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.99169921875
+      ]
+    },
+    "ribbed_cap": {
+      "index": 31,
+      "column": 7,
+      "row": 3,
+      "content_rect_px": [
+        1800,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.99169921875
+      ]
+    }
+  },
+  "display_name": "Rust Valley",
+  "floor": {
+    "texture": "rust_valley_floor.png",
+    "width": 512,
+    "height": 512,
+    "repeat_axes": [
+      "u",
+      "v"
+    ]
+  },
+  "shape_pools": {
+    "cube": [
+      "rust_crate",
+      "olive_toolbox",
+      "red_toolbox",
+      "rust_riveted_plates",
+      "turquoise_peeling",
+      "white_peeling",
+      "red_peeling",
+      "dark_plates"
+    ],
+    "box": [
+      "rust_crate",
+      "olive_toolbox",
+      "red_toolbox",
+      "yellow_vent",
+      "analog_control",
+      "locker",
+      "fan_panel",
+      "rusty_vent",
+      "fuel_can",
+      "wood_pallet",
+      "dark_plates"
+    ],
+    "sphere": [
+      "red_rust_sphere",
+      "blue_rust_sphere",
+      "yellow_rust_sphere",
+      "bare_rust_sphere",
+      "turquoise_peeling",
+      "white_peeling",
+      "red_peeling"
+    ],
+    "pillar": [
+      "peeling_blue_paint",
+      "rust_riveted_plates",
+      "hazard_diagonal",
+      "locker",
+      "wood_pallet",
+      "peeling_red_stripe",
+      "turquoise_peeling",
+      "white_peeling",
+      "red_peeling",
+      "dark_plates"
+    ],
+    "cylinder": [
+      {
+        "side": "red_drum_wrap",
+        "cap": "red_cap"
+      },
+      {
+        "side": "yellow_drum_wrap",
+        "cap": "diamond_cap"
+      },
+      {
+        "side": "blue_drum_wrap",
+        "cap": "turquoise_cap"
+      },
+      {
+        "side": "white_drum_wrap",
+        "cap": "ribbed_cap"
+      }
+    ]
+  },
+  "notes": [
+    "Same metadata schema as suburban_town_atlas.json. All tile UV bounds are texel centers; origin top-left.",
+    "RGB albedo only. Original preview swatches cropped and repacked; no additional maps or geometry required.",
+    "Sphere preview images were approximately unprojected to periodic spherical UV maps using a mirrored hidden hemisphere; not a recovered original unlit material. Flat sphere variants also have periodic U edges.",
+    "Cylinder side UV maps use a flattened/periodic approximation of the front preview; top and bottom use separate planar cap textures. Candy diagonal wraps reconstructed from sampled preview colors.",
+    "Floor texture edge-blended for repeat in both directions. Extruded 8px gutters reduce atlas bleeding but cannot isolate all mip levels.",
+    "Validate appearance, UV orientation, tiling, mip bleeding and resource handling in the existing Godot renderer. No in-engine tests performed."
+  ]
+}

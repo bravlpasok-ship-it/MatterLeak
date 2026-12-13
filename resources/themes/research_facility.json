@@ -1,0 +1,50 @@
+{
+  "id": "research_facility",
+  "display_name": "Research Facility",
+  "floor_texture": "res://resources/textures/research_facility/research_concrete_floor.png",
+  "atlas": "res://resources/textures/research_facility/research_facility_atlas.png",
+  "metadata": "res://resources/textures/research_facility/research_facility_atlas.json",
+  "shape_pools": {
+    "cube": [
+      "wood_crate",
+      "olive_storage_crate",
+      "olive_cross_braced_crate",
+      "vented_metal_crate"
+    ],
+    "box": [
+      "vented_metal_crate",
+      "electrical_panel",
+      "control_panel",
+      "riveted_vent_panel",
+      "utility_pipes",
+      "blue_steel_panel",
+      "red_steel_panel",
+      "medical_panel"
+    ],
+    "sphere": [
+      "painted_gray",
+      "painted_yellow",
+      "painted_orange",
+      "painted_red",
+      "painted_blue",
+      "painted_green",
+      "painted_purple"
+    ],
+    "cylinder": [
+      "cylinder_hazard_wrap",
+      "cylinder_hazard_wrap",
+      "painted_red",
+      "painted_blue",
+      "painted_yellow"
+    ],
+    "pillar": [
+      "white_panel_orange",
+      "concrete_blocks",
+      "concrete_blocks_yellow",
+      "blue_steel_panel",
+      "red_steel_panel"
+    ]
+  },
+  "cylinder_cap": "diamond_plate",
+  "mirror_sphere_longitude": true
+}

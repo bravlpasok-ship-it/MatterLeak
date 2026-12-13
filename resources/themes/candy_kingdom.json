@@ -1,0 +1,8 @@
+{
+  "id": "candy_kingdom",
+  "display_name": "Candy Kingdom",
+  "floor_texture": "res://resources/textures/candy_kingdom/candy_kingdom_floor.png",
+  "atlas": "res://resources/textures/candy_kingdom/candy_kingdom_atlas.png",
+  "metadata": "res://resources/textures/candy_kingdom/candy_kingdom_atlas.json",
+  "mirror_sphere_longitude": false
+}

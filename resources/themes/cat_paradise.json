@@ -1,0 +1,8 @@
+{
+  "id": "cat_paradise",
+  "display_name": "Cat Paradise",
+  "floor_texture": "res://resources/textures/cat_paradise/cat_paradise_floor.png",
+  "atlas": "res://resources/textures/cat_paradise/cat_paradise_atlas.png",
+  "metadata": "res://resources/textures/cat_paradise/cat_paradise_atlas.json",
+  "mirror_sphere_longitude": false
+}

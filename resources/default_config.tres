@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="GameConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/game_config.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+world_seed = 42817
+object_count = 360
+map_size = 120.0
+initial_radius = 0.6
+movement_speed = 4.0
+movement_speed_exponent = 0.3
+movement_acceleration = 16.0
+movement_deceleration = 20.0
+direction_smoothing = 14.0
+growth_multiplier = 1.0
+growth_factor = 0.28
+growth_animation_speed = 5.0
+size_margin = 0.06
+consumed_depth = -4.5
+stuck_timeout = 7.0
+drag_dead_zone = 10.0
+drag_sensitivity = 75.0
+camera_distance = 11.0
+camera_growth_zoom = 3.4
+camera_smoothing = 6.0
+shadows_enabled = true

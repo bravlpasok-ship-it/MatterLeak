@@ -1,0 +1,8 @@
+{
+  "id": "corrupted_memory",
+  "display_name": "Corrupted Memory",
+  "floor_texture": "res://resources/textures/corrupted_memory/corrupted_memory_floor.png",
+  "atlas": "res://resources/textures/corrupted_memory/corrupted_memory_atlas.png",
+  "metadata": "res://resources/textures/corrupted_memory/corrupted_memory_atlas.json",
+  "mirror_sphere_longitude": false
+}

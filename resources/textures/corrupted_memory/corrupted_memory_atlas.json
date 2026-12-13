@@ -1,0 +1,703 @@
+{
+  "theme": "corrupted_memory",
+  "texture": "corrupted_memory_atlas.png",
+  "width": 2048,
+  "height": 1024,
+  "columns": 8,
+  "rows": 4,
+  "cell_size": 256,
+  "padding": 8,
+  "origin": "top-left",
+  "content_size": 240,
+  "tiles": {
+    "corrupted_concrete": {
+      "index": 0,
+      "column": 0,
+      "row": 0,
+      "content_rect_px": [
+        8,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.24169921875
+      ]
+    },
+    "glitch_tiles": {
+      "index": 1,
+      "column": 1,
+      "row": 0,
+      "content_rect_px": [
+        264,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.24169921875
+      ]
+    },
+    "green_pixel_noise": {
+      "index": 2,
+      "column": 2,
+      "row": 0,
+      "content_rect_px": [
+        520,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.24169921875
+      ]
+    },
+    "magenta_scanlines": {
+      "index": 3,
+      "column": 3,
+      "row": 0,
+      "content_rect_px": [
+        776,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.24169921875
+      ]
+    },
+    "warning_crate": {
+      "index": 4,
+      "column": 4,
+      "row": 0,
+      "content_rect_px": [
+        1032,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.24169921875
+      ]
+    },
+    "glitch_crate": {
+      "index": 5,
+      "column": 5,
+      "row": 0,
+      "content_rect_px": [
+        1288,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.24169921875
+      ]
+    },
+    "server_panel": {
+      "index": 6,
+      "column": 6,
+      "row": 0,
+      "content_rect_px": [
+        1544,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.24169921875
+      ]
+    },
+    "corrupted_vent": {
+      "index": 7,
+      "column": 7,
+      "row": 0,
+      "content_rect_px": [
+        1800,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.24169921875
+      ]
+    },
+    "terminal_noise": {
+      "index": 8,
+      "column": 0,
+      "row": 1,
+      "content_rect_px": [
+        8,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.49169921875
+      ]
+    },
+    "hex_dump": {
+      "index": 9,
+      "column": 1,
+      "row": 1,
+      "content_rect_px": [
+        264,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.49169921875
+      ]
+    },
+    "cracked_screen": {
+      "index": 10,
+      "column": 2,
+      "row": 1,
+      "content_rect_px": [
+        520,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.49169921875
+      ]
+    },
+    "color_test": {
+      "index": 11,
+      "column": 3,
+      "row": 1,
+      "content_rect_px": [
+        776,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.49169921875
+      ]
+    },
+    "purple_pixel_blocks": {
+      "index": 12,
+      "column": 4,
+      "row": 1,
+      "content_rect_px": [
+        1032,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.49169921875
+      ]
+    },
+    "cyan_pixel_blocks": {
+      "index": 13,
+      "column": 5,
+      "row": 1,
+      "content_rect_px": [
+        1288,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.49169921875
+      ]
+    },
+    "cyan_scanlines": {
+      "index": 14,
+      "column": 6,
+      "row": 1,
+      "content_rect_px": [
+        1544,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.49169921875
+      ]
+    },
+    "vertical_glitch": {
+      "index": 15,
+      "column": 7,
+      "row": 1,
+      "content_rect_px": [
+        1800,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.49169921875
+      ]
+    },
+    "glitch_sphere": {
+      "index": 16,
+      "column": 0,
+      "row": 2,
+      "content_rect_px": [
+        8,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.74169921875
+      ]
+    },
+    "pixel_sphere": {
+      "index": 17,
+      "column": 1,
+      "row": 2,
+      "content_rect_px": [
+        264,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.74169921875
+      ]
+    },
+    "scanline_sphere": {
+      "index": 18,
+      "column": 2,
+      "row": 2,
+      "content_rect_px": [
+        520,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.74169921875
+      ]
+    },
+    "lime_corruption": {
+      "index": 19,
+      "column": 3,
+      "row": 2,
+      "content_rect_px": [
+        776,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.74169921875
+      ]
+    },
+    "violet_corruption": {
+      "index": 20,
+      "column": 4,
+      "row": 2,
+      "content_rect_px": [
+        1032,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.74169921875
+      ]
+    },
+    "cyan_corruption": {
+      "index": 21,
+      "column": 5,
+      "row": 2,
+      "content_rect_px": [
+        1288,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.74169921875
+      ]
+    },
+    "magenta_corruption": {
+      "index": 22,
+      "column": 6,
+      "row": 2,
+      "content_rect_px": [
+        1544,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.74169921875
+      ]
+    },
+    "missing_texture": {
+      "index": 23,
+      "column": 7,
+      "row": 2,
+      "content_rect_px": [
+        1800,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.74169921875
+      ]
+    },
+    "green_hazard_wrap": {
+      "index": 24,
+      "column": 0,
+      "row": 3,
+      "content_rect_px": [
+        8,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.99169921875
+      ]
+    },
+    "purple_hazard_wrap": {
+      "index": 25,
+      "column": 1,
+      "row": 3,
+      "content_rect_px": [
+        264,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.99169921875
+      ]
+    },
+    "cyan_glitch_wrap": {
+      "index": 26,
+      "column": 2,
+      "row": 3,
+      "content_rect_px": [
+        520,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.99169921875
+      ]
+    },
+    "magenta_glitch_wrap": {
+      "index": 27,
+      "column": 3,
+      "row": 3,
+      "content_rect_px": [
+        776,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.99169921875
+      ]
+    },
+    "diamond_cap": {
+      "index": 28,
+      "column": 4,
+      "row": 3,
+      "content_rect_px": [
+        1032,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.99169921875
+      ]
+    },
+    "violet_cap": {
+      "index": 29,
+      "column": 5,
+      "row": 3,
+      "content_rect_px": [
+        1288,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.99169921875
+      ]
+    },
+    "cyan_cap": {
+      "index": 30,
+      "column": 6,
+      "row": 3,
+      "content_rect_px": [
+        1544,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.99169921875
+      ]
+    },
+    "grid_cap": {
+      "index": 31,
+      "column": 7,
+      "row": 3,
+      "content_rect_px": [
+        1800,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.99169921875
+      ]
+    }
+  },
+  "display_name": "Corrupted Memory",
+  "floor": {
+    "texture": "corrupted_memory_floor.png",
+    "width": 512,
+    "height": 512,
+    "repeat_axes": [
+      "u",
+      "v"
+    ]
+  },
+  "shape_pools": {
+    "cube": [
+      "warning_crate",
+      "glitch_crate",
+      "purple_pixel_blocks",
+      "cyan_pixel_blocks",
+      "lime_corruption",
+      "violet_corruption",
+      "cyan_corruption",
+      "magenta_corruption",
+      "missing_texture"
+    ],
+    "box": [
+      "warning_crate",
+      "glitch_crate",
+      "server_panel",
+      "corrupted_vent",
+      "terminal_noise",
+      "hex_dump",
+      "cracked_screen",
+      "color_test",
+      "purple_pixel_blocks",
+      "cyan_pixel_blocks"
+    ],
+    "sphere": [
+      "glitch_sphere",
+      "pixel_sphere",
+      "scanline_sphere",
+      "lime_corruption",
+      "violet_corruption",
+      "cyan_corruption",
+      "magenta_corruption"
+    ],
+    "pillar": [
+      "glitch_tiles",
+      "green_pixel_noise",
+      "magenta_scanlines",
+      "server_panel",
+      "purple_pixel_blocks",
+      "cyan_pixel_blocks",
+      "cyan_scanlines",
+      "vertical_glitch",
+      "missing_texture"
+    ],
+    "cylinder": [
+      {
+        "side": "green_hazard_wrap",
+        "cap": "diamond_cap"
+      },
+      {
+        "side": "purple_hazard_wrap",
+        "cap": "violet_cap"
+      },
+      {
+        "side": "cyan_glitch_wrap",
+        "cap": "cyan_cap"
+      },
+      {
+        "side": "magenta_glitch_wrap",
+        "cap": "grid_cap"
+      }
+    ]
+  },
+  "notes": [
+    "Same metadata schema as suburban_town_atlas.json. All tile UV bounds are texel centers; origin top-left.",
+    "RGB albedo only. Original preview swatches cropped and repacked; no additional maps or geometry required.",
+    "Sphere preview images were approximately unprojected to periodic spherical UV maps using a mirrored hidden hemisphere; not a recovered original unlit material. Flat sphere variants also have periodic U edges.",
+    "Cylinder side UV maps use a flattened/periodic approximation of the front preview; top and bottom use separate planar cap textures. Candy diagonal wraps reconstructed from sampled preview colors.",
+    "Floor texture edge-blended for repeat in both directions. Extruded 8px gutters reduce atlas bleeding but cannot isolate all mip levels.",
+    "Validate appearance, UV orientation, tiling, mip bleeding and resource handling in the existing Godot renderer. No in-engine tests performed."
+  ]
+}

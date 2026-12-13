@@ -1,0 +1,8 @@
+{
+  "id": "liminal_space",
+  "display_name": "Liminal Space",
+  "floor_texture": "res://resources/textures/liminal_space/liminal_space_floor.png",
+  "atlas": "res://resources/textures/liminal_space/liminal_space_atlas.png",
+  "metadata": "res://resources/textures/liminal_space/liminal_space_atlas.json",
+  "mirror_sphere_longitude": false
+}

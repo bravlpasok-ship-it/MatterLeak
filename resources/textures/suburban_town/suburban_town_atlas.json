@@ -1,0 +1,696 @@
+{
+  "theme": "suburban_town",
+  "texture": "suburban_town_atlas.png",
+  "width": 2048,
+  "height": 1024,
+  "columns": 8,
+  "rows": 4,
+  "cell_size": 256,
+  "padding": 8,
+  "origin": "top-left",
+  "content_size": 240,
+  "tiles": {
+    "asphalt_floor": {
+      "index": 0,
+      "column": 0,
+      "row": 0,
+      "content_rect_px": [
+        8,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.24169921875
+      ]
+    },
+    "pavement_tiles": {
+      "index": 1,
+      "column": 1,
+      "row": 0,
+      "content_rect_px": [
+        264,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.24169921875
+      ]
+    },
+    "cartoon_grass": {
+      "index": 2,
+      "column": 2,
+      "row": 0,
+      "content_rect_px": [
+        520,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.24169921875
+      ]
+    },
+    "red_brick": {
+      "index": 3,
+      "column": 3,
+      "row": 0,
+      "content_rect_px": [
+        776,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.24169921875
+      ]
+    },
+    "cardboard_box": {
+      "index": 4,
+      "column": 4,
+      "row": 0,
+      "content_rect_px": [
+        1032,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.24169921875
+      ]
+    },
+    "wood_crate": {
+      "index": 5,
+      "column": 5,
+      "row": 0,
+      "content_rect_px": [
+        1288,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.24169921875
+      ]
+    },
+    "blue_cooler": {
+      "index": 6,
+      "column": 6,
+      "row": 0,
+      "content_rect_px": [
+        1544,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.24169921875
+      ]
+    },
+    "red_cooler": {
+      "index": 7,
+      "column": 7,
+      "row": 0,
+      "content_rect_px": [
+        1800,
+        8,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.00830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.24169921875
+      ]
+    },
+    "yellow_bin": {
+      "index": 8,
+      "column": 0,
+      "row": 1,
+      "content_rect_px": [
+        8,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.49169921875
+      ]
+    },
+    "mint_bin": {
+      "index": 9,
+      "column": 1,
+      "row": 1,
+      "content_rect_px": [
+        264,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.49169921875
+      ]
+    },
+    "cream_cabinet": {
+      "index": 10,
+      "column": 2,
+      "row": 1,
+      "content_rect_px": [
+        520,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.49169921875
+      ]
+    },
+    "vending_panel": {
+      "index": 11,
+      "column": 3,
+      "row": 1,
+      "content_rect_px": [
+        776,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.49169921875
+      ]
+    },
+    "blue_mailbox": {
+      "index": 12,
+      "column": 4,
+      "row": 1,
+      "content_rect_px": [
+        1032,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.49169921875
+      ]
+    },
+    "white_fence": {
+      "index": 13,
+      "column": 5,
+      "row": 1,
+      "content_rect_px": [
+        1288,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.49169921875
+      ]
+    },
+    "wood_planks": {
+      "index": 14,
+      "column": 6,
+      "row": 1,
+      "content_rect_px": [
+        1544,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.49169921875
+      ]
+    },
+    "red_white_panel": {
+      "index": 15,
+      "column": 7,
+      "row": 1,
+      "content_rect_px": [
+        1800,
+        264,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.25830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.49169921875
+      ]
+    },
+    "ball_red_cream": {
+      "index": 16,
+      "column": 0,
+      "row": 2,
+      "content_rect_px": [
+        8,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.74169921875
+      ]
+    },
+    "ball_blue_cream_yellow": {
+      "index": 17,
+      "column": 1,
+      "row": 2,
+      "content_rect_px": [
+        264,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.74169921875
+      ]
+    },
+    "ball_mint_cream_pink": {
+      "index": 18,
+      "column": 2,
+      "row": 2,
+      "content_rect_px": [
+        520,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.74169921875
+      ]
+    },
+    "solid_yellow": {
+      "index": 19,
+      "column": 3,
+      "row": 2,
+      "content_rect_px": [
+        776,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.74169921875
+      ]
+    },
+    "solid_mint": {
+      "index": 20,
+      "column": 4,
+      "row": 2,
+      "content_rect_px": [
+        1032,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.74169921875
+      ]
+    },
+    "solid_blue": {
+      "index": 21,
+      "column": 5,
+      "row": 2,
+      "content_rect_px": [
+        1288,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.74169921875
+      ]
+    },
+    "solid_coral": {
+      "index": 22,
+      "column": 6,
+      "row": 2,
+      "content_rect_px": [
+        1544,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.74169921875
+      ]
+    },
+    "solid_lavender": {
+      "index": 23,
+      "column": 7,
+      "row": 2,
+      "content_rect_px": [
+        1800,
+        520,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.50830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.74169921875
+      ]
+    },
+    "cylinder_red_wrap": {
+      "index": 24,
+      "column": 0,
+      "row": 3,
+      "content_rect_px": [
+        8,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.004150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.120849609375,
+        0.99169921875
+      ]
+    },
+    "cylinder_yellow_wrap": {
+      "index": 25,
+      "column": 1,
+      "row": 3,
+      "content_rect_px": [
+        264,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.129150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.245849609375,
+        0.99169921875
+      ]
+    },
+    "cylinder_blue_wrap": {
+      "index": 26,
+      "column": 2,
+      "row": 3,
+      "content_rect_px": [
+        520,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.254150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.370849609375,
+        0.99169921875
+      ]
+    },
+    "cylinder_orange_wrap": {
+      "index": 27,
+      "column": 3,
+      "row": 3,
+      "content_rect_px": [
+        776,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.379150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.495849609375,
+        0.99169921875
+      ]
+    },
+    "cap_cream": {
+      "index": 28,
+      "column": 4,
+      "row": 3,
+      "content_rect_px": [
+        1032,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.504150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.620849609375,
+        0.99169921875
+      ]
+    },
+    "cap_coral": {
+      "index": 29,
+      "column": 5,
+      "row": 3,
+      "content_rect_px": [
+        1288,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.629150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.745849609375,
+        0.99169921875
+      ]
+    },
+    "cap_blue": {
+      "index": 30,
+      "column": 6,
+      "row": 3,
+      "content_rect_px": [
+        1544,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.754150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.870849609375,
+        0.99169921875
+      ]
+    },
+    "wood_cap": {
+      "index": 31,
+      "column": 7,
+      "row": 3,
+      "content_rect_px": [
+        1800,
+        776,
+        240,
+        240
+      ],
+      "uv_min_texel_center": [
+        0.879150390625,
+        0.75830078125
+      ],
+      "uv_max_texel_center": [
+        0.995849609375,
+        0.99169921875
+      ]
+    }
+  },
+  "display_name": "Suburban Town",
+  "floor": {
+    "texture": "suburban_town_floor.png",
+    "width": 512,
+    "height": 512,
+    "repeat_axes": [
+      "u",
+      "v"
+    ]
+  },
+  "shape_pools": {
+    "cube": [
+      "cardboard_box",
+      "wood_crate",
+      "blue_cooler",
+      "red_cooler"
+    ],
+    "box": [
+      "cardboard_box",
+      "wood_crate",
+      "blue_cooler",
+      "red_cooler",
+      "yellow_bin",
+      "mint_bin",
+      "cream_cabinet",
+      "vending_panel",
+      "blue_mailbox"
+    ],
+    "sphere": [
+      "ball_red_cream",
+      "ball_blue_cream_yellow",
+      "ball_mint_cream_pink",
+      "solid_yellow",
+      "solid_mint",
+      "solid_blue",
+      "solid_coral",
+      "solid_lavender"
+    ],
+    "cylinder": [
+      {
+        "side": "cylinder_red_wrap",
+        "cap": "cap_cream"
+      },
+      {
+        "side": "cylinder_yellow_wrap",
+        "cap": "cap_cream"
+      },
+      {
+        "side": "cylinder_blue_wrap",
+        "cap": "cap_blue"
+      },
+      {
+        "side": "cylinder_orange_wrap",
+        "cap": "cap_cream"
+      }
+    ],
+    "pillar": [
+      "red_white_panel",
+      "wood_planks",
+      "red_brick",
+      "cream_cabinet",
+      "solid_coral",
+      "solid_blue"
+    ]
+  },
+  "notes": [
+    "Tile rectangles are top-left-origin pixel coordinates; UV bounds are texel centers, not outer cell boundaries.",
+    "Object texture IDs and pools are suggested semantic mappings; adapt to existing renderer without changing gameplay.",
+    "Sphere stripe maps are reconstructed as flat periodic longitude bands from the generated ball swatches. Use spherical UV, not a rendered ball silhouette.",
+    "Cylinder side maps have horizontal bands and periodic U edges; caps use separate planar UV.",
+    "Standalone asphalt floor is edge-blended for repetition in both axes; visually validate tiling in engine.",
+    "Extruded 8px gutters reduce atlas bleed but do not guarantee isolation at all mip levels.",
+    "All images are RGB albedo; no extra material maps."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "nuclear_bunker",
+  "display_name": "Nuclear Bunker",
+  "floor_texture": "res://resources/textures/nuclear_bunker/nuclear_bunker_floor.png",
+  "atlas": "res://resources/textures/nuclear_bunker/nuclear_bunker_atlas.png",
+  "metadata": "res://resources/textures/nuclear_bunker/nuclear_bunker_atlas.json",
+  "mirror_sphere_longitude": false
+}
